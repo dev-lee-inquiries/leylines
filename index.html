@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leylines — a card game of six elements</title>
+<meta name="description" content="Leylines is a tactical card game for Android: quick duels across six elements, hundreds of cards, and spells you can answer on your rival's turn. Origins, the first set, is in development.">
+<meta name="theme-color" content="#080a11">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://leylinesccg.com/">
+<link rel="alternate" hreflang="en" href="https://leylinesccg.com/">
+<link rel="alternate" hreflang="id" href="https://leylinesccg.com/id.html">
+<link rel="alternate" hreflang="x-default" href="https://leylinesccg.com/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://leylinesccg.com/">
+<meta property="og:title" content="Leylines — a card game of six elements">
+<meta property="og:description" content="Quick tactical duels across six elements. Origins, the first set, is in development for Android.">
+<meta property="og:image" content="https://leylinesccg.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#elements">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="#top" aria-label="Leylines, back to top">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M16 2.5 27 9.2v13.6L16 29.5 5 22.8V9.2z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <circle cx="16" cy="16" r="3.3" fill="currentColor"/>
+      </svg>
+      <span class="brand__word">Leylines</span>
+    </a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#elements">Elements</a>
+      <a href="#game">The game</a>
+      <a href="#cards">Cards</a>
+      <a href="#set">Origins</a>
+    </nav>
+    <div class="nav__end">
+      <div class="lang" role="group" aria-label="Language" data-lang-switch>
+        <a class="lang__opt is-on" href="index.html" hreflang="en" lang="en" aria-current="true">EN</a>
+        <a class="lang__opt" href="id.html" hreflang="id" lang="id">ID</a>
+      </div>
+      <span class="nav__cta">Coming soon</span>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="kicker">Origins <span class="dot">·</span> Set one</p>
+        <h1 class="hero__title">Six elements.<br>One battlefield.</h1>
+        <p class="lead">
+          Leylines is a tactical card game built for the phone in your hand. Two casters, six
+          elements, and a duel that comes down to how you spend what you have.
+        </p>
+        <div class="hero__actions">
+          <span class="badge" role="img" aria-label="Coming soon to Google Play">
+            <svg class="badge__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3.6 2.4 15 12 3.6 21.6z" fill="currentColor" opacity=".9"/>
+              <path d="M3.6 2.4 17.4 9.6 15 12z" fill="currentColor" opacity=".55"/>
+              <path d="M3.6 21.6 15 12l2.4 2.4z" fill="currentColor" opacity=".35"/>
+            </svg>
+            <span>Google Play <em>coming soon</em></span>
+          </span>
+          <a class="ghost" href="#cards">See the card set</a>
+        </div>
+        <ul class="meta" role="list">
+          <li>Android</li>
+          <li>Hundreds of cards</li>
+          <li>In development</li>
+        </ul>
+      </div>
+      <div class="hero__art">
+        <img class="hero__box" src="assets/hero-box.webp" width="1100" height="822"
+             alt="The Leylines: Origins booster box, showing the set's six element sigils."
+             fetchpriority="high" decoding="async">
+        <img class="hero__pack" src="assets/pack.webp" width="620" height="829"
+             alt="An Origins play booster pack." decoding="async">
+      </div>
+    </div>
+    <div class="hero__fade" aria-hidden="true"></div>
+  </section>
+  <section class="section" id="elements">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <p class="kicker">The hexagon</p>
+        <h2>Six Unique Elements</h2>
+        <p class="sub">
+          Every card is powered by the resources of its own element. Pick the ones you want to build
+          around, and learn how the others will come at you.
+        </p>
+      </header>
+      <ul class="elements" role="list">
+        <li class="element reveal" style="--el:#f4dfa1">
+          <img src="assets/elements/zeal.webp" width="320" height="320" alt="" loading="lazy" decoding="async">
+          <h3>Zeal</h3>
+          <p>Sun-forged and disciplined. Holds the line, then wins it.</p>
+        </li>
+        <li class="element reveal" style="--el:#72c9ed">
+          <img src="assets/elements/aether.webp" width="320" height="320" alt="" loading="lazy" decoding="async">
+          <h3>Aether</h3>
+          <p>Illusion and motion. Answers you before you have asked.</p>
+        </li>
+        <li class="element reveal" style="--el:#9d97a4">
+          <img src="assets/elements/miasma.webp" width="320" height="320" alt="" loading="lazy" decoding="async">
+          <h3>Miasma</h3>
+          <p>Decay that never hurries. Every turn it takes something.</p>
+        </li>
+        <li class="element reveal" style="--el:#ff8874">
+          <img src="assets/elements/fire.webp" width="320" height="320" alt="" loading="lazy" decoding="async">
+          <h3>Fire</h3>
+          <p>Fast and loud. It burns bright, and it burns out.</p>
+        </li>
+        <li class="element reveal" style="--el:#8ddb91">
+          <img src="assets/elements/verdant.webp" width="320" height="320" alt="" loading="lazy" decoding="async">
+          <h3>Verdant</h3>
+          <p>Growth, and the patience to use it.</p>
+        </li>
+        <li class="element reveal" style="--el:#c08cf5">
+          <img src="assets/elements/cosmos.webp" width="320" height="320" alt="" loading="lazy" decoding="async">
+          <h3>Cosmos</h3>
+          <p>Gravity wells, the Void, and cards that refuse to stay gone.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--panel" id="game">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <p class="kicker">The game</p>
+        <h2>Small duel, real decisions</h2>
+        <p class="sub">
+          Matches are quick and the board is easy to read. The depth is in what you do with it.
+        </p>
+      </header>
+      <ul class="features" role="list">
+        <li class="feature reveal">
+          <span class="feature__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="7.5" y="2.5" width="9" height="19" rx="2"/><path d="M10.5 18.5h3"/>
+            </svg>
+          </span>
+          <h3>Built for a phone</h3>
+          <p>Cards are big enough to read without zooming. Aiming, blocking and attacking each take a single gesture, so you spend your time thinking instead of tapping around.</p>
+        </li>
+        <li class="feature reveal">
+          <span class="feature__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 18h16"/><path d="M4 13h16"/><path d="M8 7l4 4 4-4"/>
+            </svg>
+          </span>
+          <h3>You can always answer back</h3>
+          <p>Quick Spells can be played on your rival's turn, in reply to whatever they just did. Some cancel a spell before it lands, and some make the caster pay extra to save it.</p>
+        </li>
+        <li class="feature reveal">
+          <span class="feature__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2.8 20 7v10l-8 4.2L4 17V7z"/><path d="M12 8.4 15.2 10v3.9L12 15.6 8.8 13.9V10z"/>
+            </svg>
+          </span>
+          <h3>Six elements, six ways to play</h3>
+          <p>Each element plays by its own rules, so every matchup asks something different of you. Cosmos, the sixth, is a full element with its own resources and its own abilities.</p>
+        </li>
+        <li class="feature reveal">
+          <span class="feature__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 3v18"/><path d="M5 8.5h14"/><path d="M5 15.5h14"/>
+            </svg>
+          </span>
+          <h3>Eight cards in every pack</h3>
+          <p>Five Commons, two Uncommons and a Rare, sometimes better, so there is always something worth a second look. Open enough packs and you earn a wildcard for the card you are still missing. Matches and daily quests pay for packs.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="cards">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <p class="kicker">From the set</p>
+        <h2>Origins</h2>
+        <p class="sub">Twelve illustrations from the set. Every card in the game belongs to the same world.</p>
+      </header>
+      <ul class="gallery" role="list">
+        <li class="tile reveal" style="--el:#f4dfa1">
+          <img src="assets/cards/celestial-avatar.webp" width="640" height="350" alt="Celestial Avatar — a radiant winged figure descending over a battlefield." loading="lazy" decoding="async">
+          <div class="tile__cap"><strong>Celestial Avatar</strong><span>Zeal</span></div>
+        </li>
+        <li class="tile reveal" style="--el:#f4dfa1">
+          <img src="assets/cards/shield-maiden-of-valhalla.webp" width="640" height="350" alt="Shield-Maiden of Valhalla — an armoured warrior on a frozen shore." loading="lazy" decoding="async">
+          <div class="tile__cap"><strong>Shield-Maiden of Valhalla</strong><span>Zeal</span></div>
+        </li>
+        <li class="tile reveal" style="--el:#f4dfa1">
+          <img src="assets/cards/divine-balance.webp" width="640" height="360" alt="Divine Balance — a white-robed figure beside a set of scales and a dark portal." loading="lazy" decoding="async">
+          <div class="tile__cap"><strong>Divine Balance</strong><span>Zeal</span></div>
+        </li>
+        <li class="tile reveal" style="--el:#72c9ed">
+          <img src="assets/cards/chieftain-of-the-deep.webp" width="640" height="350" alt="Chieftain of the Deep — a merfolk warlord crowned in coral." loading="lazy" decoding="async">
+          <div class="tile__cap"><strong>Chieftain of the Deep</strong><span>Aether</span></div>
+        </li>
+        <li class="tile reveal" style="--el:#72c9ed">
+          <img src="assets/cards/aetheric-fracture.webp" width="640" height="350" alt="Aetheric Fracture — a burst of blue energy splitting a stone arch." loading="lazy" decoding="async">
+          <div class="tile__cap"><strong>Aetheric Fracture</strong><span>Aether</span></div>
+        </li>
+        <li class="tile reveal" style="--el:#9d97a4">
+          <img src="assets/cards/eclipse-of-dread.webp" width="640" height="350" alt="Eclipse of Dread — a black sun over a ruined city." loading="lazy" decoding="async">
+          <div class="tile__cap"><strong>Eclipse of Dread</strong><span>Miasma</span></div>
+        </li>
+        <li class="tile reveal" style="--el:#9d97a4">
+          <img src="assets/cards/paladin-of-charon.webp" width="640" height="350" alt="Paladin of Charon — a horned knight wading through grey water." loading="lazy" decoding="async">
+          <div class="tile__cap"><strong>Paladin of Charon</strong><span>Miasma</span></div>
+        </li>
+        <li class="tile reveal" style="--el:#ff8874">
+          <img src="assets/cards/draconic-tyrant.webp" width="640" height="350" alt="Draconic Tyrant — a dragon burning a coastal town." loading="lazy" decoding="async">
+          <div class="tile__cap"><strong>Draconic Tyrant</strong><span>Fire</span></div>
+        </li>
+        <li class="tile reveal" style="--el:#ff8874">
+          <img src="assets/cards/lightning-strike.webp" width="640" height="350" alt="Lightning Strike — a bolt splitting the sky over a keep." loading="lazy" decoding="async">
+          <div class="tile__cap"><strong>Lightning Strike</strong><span>Fire</span></div>
+        </li>
+        <li class="tile reveal" style="--el:#8ddb91">
+          <img src="assets/cards/keepers-of-the-hidden-grove.webp" width="640" height="350" alt="Keepers of the Hidden Grove — travellers beneath a canopy of roots." loading="lazy" decoding="async">
+          <div class="tile__cap"><strong>Keepers of the Hidden Grove</strong><span>Verdant</span></div>
+        </li>
+        <li class="tile reveal" style="--el:#8ddb91">
+          <img src="assets/cards/curse-of-the-gorgon.webp" width="640" height="350" alt="Curse of the Gorgon — a bronze figure bound by a green serpent." loading="lazy" decoding="async">
+          <div class="tile__cap"><strong>Curse of the Gorgon</strong><span>Verdant</span></div>
+        </li>
+        <li class="tile reveal" style="--el:#8ddb91">
+          <img src="assets/cards/sundering-of-earth.webp" width="640" height="350" alt="Sundering of Earth — standing stones torn up by green roots." loading="lazy" decoding="async">
+          <div class="tile__cap"><strong>Sundering of Earth</strong><span>Verdant</span></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--band" id="set">
+    <div class="wrap band">
+      <div class="band__art reveal">
+        <img src="assets/pack.webp" width="620" height="829" alt="" loading="lazy" decoding="async">
+      </div>
+      <div class="band__copy reveal">
+        <p class="kicker">Set one</p>
+        <h2>Origins is being built now</h2>
+        <p>
+          One set, one world, and a deck built from what you own. Origins runs today in internal
+          builds on Android; this page is the first thing we have made public.
+        </p>
+        <dl class="stats">
+          <div><dt>370+</dt><dd>cards in the set</dd></div>
+          <div><dt>6</dt><dd>elements to build around</dd></div>
+          <div><dt>8</dt><dd>cards in every pack</dd></div>
+          <div><dt>1</dt><dd>Rare slot in every pack</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+  <section class="section section--cta">
+    <div class="wrap cta reveal">
+      <h2>Origins is coming to Android</h2>
+      <p>We don't have a date yet — the set is still being finished. Leave your email and we'll write once, when the first public build is ready.</p>
+      <form class="notify" id="notify" novalidate
+            data-wait="Sending…"
+            data-done="You're on the list. We'll write once, when Origins launches."
+            data-invalid="That doesn't look like an email address."
+            data-mailto="Until then, email us at"
+            data-error="That didn't go through — please try again, or email us at">
+        <label class="sr-only" for="notify-email">Your email</label>
+        <input class="notify__field" id="notify-email" name="email" type="email" inputmode="email"
+               autocomplete="email" placeholder="you@example.com" required>
+        <button class="notify__button" type="submit">Notify me</button>
+        <!-- A bot fills this and a person never sees it; the server drops anything that does. -->
+        <input class="notify__trap" type="text" name="company" tabindex="-1" autocomplete="off"
+               aria-hidden="true">
+      </form>
+      <p class="notify__note">Just one email, when Origins launches. Nothing else, and you can ask us to stop whenever you like.</p>
+      <p class="notify__status" id="notify-status" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="wrap foot__inner">
+      <div class="foot__brand">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16 2.5 27 9.2v13.6L16 29.5 5 22.8V9.2z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+          <circle cx="16" cy="16" r="3.3" fill="currentColor"/>
+        </svg>
+        <span>Leylines</span>
+      </div>
+      <p class="foot__legal">
+        © <span id="year">2026</span> Leylines. An independent project:
+        every card, illustration and rule was created for this game.
+      </p>
+      <p class="foot__made">Built by <a href="mailto:devlee.inquiries@gmail.com">DevLee</a></p>
+    </div>
+  </footer>
+
+</main>
+
+<script src="lang.js"></script>
+<script src="subscribe.js"></script>
+<script>
+  // Nav picks up a border once the page has scrolled past the hero's first band.
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('nav--scrolled', window.scrollY > 24);
+  onScroll();
+  addEventListener('scroll', onScroll, { passive: true });
+
+  // Reveal on scroll. Everything is visible without JS (the .reveal rule only hides it when
+  // <html> carries .js), so a blocked script or a crawler still sees the whole page.
+  document.documentElement.classList.add('js');
+  const items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const io = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) { entry.target.classList.add('in'); io.unobserve(entry.target); }
+      }
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    items.forEach((el) => io.observe(el));
+  } else {
+    items.forEach((el) => el.classList.add('in'));
+  }
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

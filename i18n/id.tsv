@@ -1,0 +1,73 @@
+# Leylines landing page - English -> Bahasa Indonesia.
+# One row per string:  count ||| english ||| indonesian
+# `count` is how many times the English string occurs in index.html. Tools/TranslateSite.ps1
+# fails if a row no longer matches, so an edited page cannot ship half-translated.
+1 ||| <html lang="en"> ||| <html lang="id">
+1 ||| <title>Leylines — a card game of six elements</title> ||| <title>Leylines — permainan kartu dengan enam elemen</title>
+1 ||| content="Leylines is a tactical card game for Android: quick duels across six elements, hundreds of cards, and spells you can answer on your rival's turn. Origins, the first set, is in development." ||| content="Leylines adalah permainan kartu taktis untuk Android: duel singkat dengan enam elemen, ratusan kartu, dan sihir yang bisa kamu balas di giliran lawan. Origins, seri pertamanya, sedang dikembangkan."
+1 ||| content="Leylines — a card game of six elements" ||| content="Leylines — permainan kartu dengan enam elemen"
+1 ||| content="Quick tactical duels across six elements. Origins, the first set, is in development for Android." ||| content="Duel taktis singkat dengan enam elemen. Origins, seri pertama, sedang dikembangkan untuk Android."
+1 ||| <link rel="canonical" href="https://leylinesccg.com/"> ||| <link rel="canonical" href="https://leylinesccg.com/id.html">
+1 ||| <meta property="og:url" content="https://leylinesccg.com/"> ||| <meta property="og:url" content="https://leylinesccg.com/id.html">
+1 ||| <meta property="og:locale" content="en_US"> ||| <meta property="og:locale" content="id_ID">
+1 ||| <meta property="og:locale:alternate" content="id_ID"> ||| <meta property="og:locale:alternate" content="en_US">
+1 ||| <a class="skip" href="#elements">Skip to content</a> ||| <a class="skip" href="#elements">Lewati ke konten</a>
+1 ||| aria-label="Leylines, back to top" ||| aria-label="Leylines, kembali ke atas"
+1 ||| aria-label="Sections" ||| aria-label="Bagian"
+1 ||| <a href="#elements">Elements</a> ||| <a href="#elements">Elemen</a>
+1 ||| <a href="#game">The game</a> ||| <a href="#game">Permainan</a>
+1 ||| <a href="#cards">Cards</a> ||| <a href="#cards">Kartu</a>
+1 ||| aria-label="Language" ||| aria-label="Bahasa"
+1 ||| <a class="lang__opt is-on" href="index.html" hreflang="en" lang="en" aria-current="true">EN</a> ||| <a class="lang__opt" href="index.html" hreflang="en" lang="en">EN</a>
+1 ||| <a class="lang__opt" href="id.html" hreflang="id" lang="id">ID</a> ||| <a class="lang__opt is-on" href="id.html" hreflang="id" lang="id" aria-current="true">ID</a>
+1 ||| <span class="nav__cta">Coming soon</span> ||| <span class="nav__cta">Segera hadir</span>
+1 ||| Origins <span class="dot">·</span> Set one ||| Origins <span class="dot">·</span> Seri pertama
+1 ||| Six elements.<br>One battlefield. ||| Enam elemen.<br>Satu medan tempur.
+1 ||| Leylines is a tactical card game built for the phone in your hand. Two casters, six elements, and a duel that comes down to how you spend what you have. ||| Leylines adalah permainan kartu taktis yang dibuat untuk ponsel di tanganmu. Dua penyihir, enam elemen, dan duel yang ditentukan oleh cara kamu memakai apa yang kamu punya.
+1 ||| aria-label="Coming soon to Google Play" ||| aria-label="Segera hadir di Google Play"
+1 ||| <span>Google Play <em>coming soon</em></span> ||| <span>Google Play <em>segera hadir</em></span>
+1 ||| <a class="ghost" href="#cards">See the card set</a> ||| <a class="ghost" href="#cards">Lihat kartunya</a>
+1 ||| <li>Hundreds of cards</li> ||| <li>Ratusan kartu</li>
+1 ||| <li>In development</li> ||| <li>Sedang dikembangkan</li>
+1 ||| <p class="kicker">The hexagon</p> ||| <p class="kicker">Heksagon</p>
+1 ||| <h2>Six Unique Elements</h2> ||| <h2>Enam Elemen Unik</h2>
+1 ||| Every card is powered by the resources of its own element. Pick the ones you want to build around, and learn how the others will come at you. ||| Setiap kartu ditenagai sumber daya dari elemennya sendiri. Pilih elemen yang ingin kamu andalkan, lalu pelajari bagaimana elemen lain akan menyerangmu.
+1 ||| <p>Sun-forged and disciplined. Holds the line, then wins it.</p> ||| <p>Ditempa matahari dan penuh disiplin. Menahan garis, lalu memenanginya.</p>
+1 ||| <p>Illusion and motion. Answers you before you have asked.</p> ||| <p>Ilusi dan gerak. Menjawab sebelum kamu bertanya.</p>
+1 ||| <p>Decay that never hurries. Every turn it takes something.</p> ||| <p>Pembusukan yang tak pernah terburu. Tiap giliran ia mengambil sesuatu.</p>
+1 ||| <p>Fast and loud. It burns bright, and it burns out.</p> ||| <p>Cepat dan berisik. Menyala terang, lalu padam.</p>
+1 ||| <p>Growth, and the patience to use it.</p> ||| <p>Pertumbuhan, dan kesabaran untuk memakainya.</p>
+1 ||| <p>Gravity wells, the Void, and cards that refuse to stay gone.</p> ||| <p>Gravity well, The Void, dan kartu yang menolak tetap hilang.</p>
+1 ||| <p class="kicker">The game</p> ||| <p class="kicker">Permainan</p>
+1 ||| <h2>Small duel, real decisions</h2> ||| <h2>Duel singkat, keputusan nyata</h2>
+1 ||| Matches are quick and the board is easy to read. The depth is in what you do with it. ||| Pertandingan berjalan cepat dan papannya mudah dibaca. Kedalamannya ada pada apa yang kamu lakukan dengannya.
+1 ||| <h3>Built for a phone</h3> ||| <h3>Dibuat untuk ponsel</h3>
+1 ||| Cards are big enough to read without zooming. Aiming, blocking and attacking each take a single gesture, so you spend your time thinking instead of tapping around. ||| Kartu cukup besar untuk dibaca tanpa zoom. Membidik, memblok, dan menyerang masing-masing cukup satu gerakan, jadi waktumu habis untuk berpikir, bukan untuk mengetuk ke sana kemari.
+1 ||| <h3>You can always answer back</h3> ||| <h3>Kamu selalu bisa membalas</h3>
+1 ||| Quick Spells can be played on your rival's turn, in reply to whatever they just did. Some cancel a spell before it lands, and some make the caster pay extra to save it. ||| Quick Spell bisa dimainkan di giliran lawan, sebagai balasan atas apa yang baru ia lakukan. Ada yang membatalkan sihir sebelum mendarat, ada yang membuat pemainnya membayar lebih untuk menyelamatkannya.
+1 ||| <h3>Six elements, six ways to play</h3> ||| <h3>Enam elemen, enam gaya bermain</h3>
+1 ||| Each element plays by its own rules, so every matchup asks something different of you. Cosmos, the sixth, is a full element with its own resources and its own abilities. ||| Setiap elemen punya aturan mainnya sendiri, jadi tiap pertarungan menuntut hal yang berbeda darimu. Cosmos, yang keenam, adalah elemen penuh dengan sumber daya dan kemampuannya sendiri.
+1 ||| <h3>Eight cards in every pack</h3> ||| <h3>Delapan kartu di setiap paket</h3>
+1 ||| Five Commons, two Uncommons and a Rare, sometimes better, so there is always something worth a second look. Open enough packs and you earn a wildcard for the card you are still missing. Matches and daily quests pay for packs. ||| Lima Common, dua Uncommon, dan satu Langka, kadang lebih baik lagi, jadi selalu ada yang layak dilihat dua kali. Buka cukup banyak paket dan kamu mendapat wildcard untuk kartu yang masih kurang. Pertandingan dan misi harian membayar paketnya.
+1 ||| <p class="kicker">From the set</p> ||| <p class="kicker">Dari seri ini</p>
+1 ||| Twelve illustrations from the set. Every card in the game belongs to the same world. ||| Dua belas ilustrasi dari seri ini. Setiap kartu di permainan ini hidup di dunia yang sama.
+1 ||| <p class="kicker">Set one</p> ||| <p class="kicker">Seri pertama</p>
+1 ||| <h2>Origins is being built now</h2> ||| <h2>Origins sedang dibangun sekarang</h2>
+1 ||| One set, one world, and a deck built from what you own. Origins runs today in internal builds on Android; this page is the first thing we have made public. ||| Satu seri, satu dunia, dan dek yang dibangun dari apa yang kamu miliki. Origins sudah berjalan hari ini di build internal di Android; halaman ini yang pertama kami buka ke publik.
+1 ||| <dd>cards in the set</dd> ||| <dd>kartu di seri ini</dd>
+1 ||| <dd>elements to build around</dd> ||| <dd>elemen untuk dijadikan andalan</dd>
+1 ||| <dd>cards in every pack</dd> ||| <dd>kartu di tiap paket</dd>
+1 ||| <dd>Rare slot in every pack</dd> ||| <dd>slot Langka di tiap paket</dd>
+1 ||| <h2>Origins is coming to Android</h2> ||| <h2>Origins segera hadir di Android</h2>
+1 ||| We don't have a date yet — the set is still being finished. Leave your email and we'll write once, when the first public build is ready. ||| Kami belum punya tanggal — serinya masih diselesaikan. Tinggalkan emailmu dan kami akan menulis sekali, saat build publik pertama siap.
+1 ||| An independent project: ||| Proyek independen:
+1 ||| every card, illustration and rule was created for this game. ||| setiap kartu, ilustrasi, dan aturan dibuat khusus untuk permainan ini.
+1 ||| <p class="foot__made">Built by ||| <p class="foot__made">Dibuat oleh
+1 ||| data-wait="Sending…" ||| data-wait="Mengirim…"
+1 ||| data-done="You're on the list. We'll write once, when Origins launches." ||| data-done="Kamu sudah di daftar. Kami akan menulis sekali, saat Origins diluncurkan."
+1 ||| data-invalid="That doesn't look like an email address." ||| data-invalid="Itu sepertinya bukan alamat email."
+1 ||| data-error="That didn't go through — please try again, or email us at" ||| data-error="Belum terkirim — coba lagi, atau email kami di"
+1 ||| <label class="sr-only" for="notify-email">Your email</label> ||| <label class="sr-only" for="notify-email">Emailmu</label>
+1 ||| >Notify me</button> ||| >Beri tahu saya</button>
+1 ||| Just one email, when Origins launches. Nothing else, and you can ask us to stop whenever you like. ||| Hanya satu email, saat Origins diluncurkan. Tidak ada yang lain, dan kamu boleh minta berhenti kapan saja.
+1 ||| data-mailto="Until then, email us at" ||| data-mailto="Sementara itu, email kami di"

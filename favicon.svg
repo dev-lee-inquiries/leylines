@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Leylines">
+  <rect width="64" height="64" rx="13" fill="#080a12"/>
+  <path d="M32 6.5 55 20v24L32 57.5 9 44V20z" fill="none" stroke="#c9a227" stroke-width="2.2"/>
+  <circle cx="32" cy="32" r="4.6" fill="#e7cf84"/>
+  <g>
+    <circle cx="49" cy="32" r="3.4" fill="#f4dfa1"/>
+    <circle cx="40.5" cy="46.7" r="3.4" fill="#72c9ed"/>
+    <circle cx="23.5" cy="46.7" r="3.4" fill="#9d97a4"/>
+    <circle cx="15" cy="32" r="3.4" fill="#ff8874"/>
+    <circle cx="23.5" cy="17.3" r="3.4" fill="#8ddb91"/>
+    <circle cx="40.5" cy="17.3" r="3.4" fill="#c08cf5"/>
+  </g>
+</svg>
